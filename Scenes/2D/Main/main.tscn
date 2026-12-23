@@ -1,4 +1,4 @@
-[gd_scene load_steps=11 format=3 uid="uid://dbqe8lxyfj3ug"]
+[gd_scene format=3 uid="uid://dbqe8lxyfj3ug"]
 
 [ext_resource type="PackedScene" uid="uid://dsgqh8mqbjihe" path="res://Scenes/2D/Main/camera.tscn" id="1_560fx"]
 [ext_resource type="PackedScene" uid="uid://b28eixq62pntf" path="res://Scenes/2D/Sub/Fucker/fucker_ai_wip.tscn" id="3_4551s"]
@@ -11,78 +11,79 @@
 [ext_resource type="Script" uid="uid://ca1asq2elutmv" path="res://Scripts/gunshot_sfx.gd" id="9_ykg64"]
 [ext_resource type="PackedScene" uid="uid://bi0xqmuxg31ua" path="res://Scenes/UI/mouse_cursor.tscn" id="10_ykg64"]
 
-[node name="Main" type="Node2D"]
+[node name="Main" type="Node2D" unique_id=365318437]
 
-[node name="Camera" parent="." instance=ExtResource("1_560fx")]
+[node name="Camera" parent="." unique_id=27245055 instance=ExtResource("1_560fx")]
 
-[node name="Back" type="Node2D" parent="."]
+[node name="Back" type="Node2D" parent="." unique_id=1088383079]
 
-[node name="Target_Spawner" parent="Back" instance=ExtResource("6_i4dpe")]
+[node name="Target_Spawner" parent="Back" unique_id=295952680 instance=ExtResource("6_i4dpe")]
 position = Vector2(425, 174)
 scale = Vector2(0.5, 0.5)
 health = 3
 
-[node name="Target_Spawner2" parent="Back" instance=ExtResource("6_i4dpe")]
+[node name="Target_Spawner2" parent="Back" unique_id=527532254 instance=ExtResource("6_i4dpe")]
 position = Vector2(552, 174)
 scale = Vector2(0.5, 0.5)
 health = 3
 
-[node name="Target_Spawner3" parent="Back" instance=ExtResource("6_i4dpe")]
+[node name="Target_Spawner3" parent="Back" unique_id=926935763 instance=ExtResource("6_i4dpe")]
 position = Vector2(690, 174)
 scale = Vector2(0.5, 0.5)
 health = 3
 
-[node name="Front" type="Node2D" parent="."]
+[node name="Front" type="Node2D" parent="." unique_id=1956194855]
 
-[node name="Target_Spawner" parent="Front" instance=ExtResource("6_i4dpe")]
+[node name="Target_Spawner" parent="Front" unique_id=821143342 instance=ExtResource("6_i4dpe")]
 position = Vector2(425, 325)
 health = 3
 
-[node name="Target_Spawner2" parent="Front" instance=ExtResource("6_i4dpe")]
+[node name="Target_Spawner2" parent="Front" unique_id=1838593909 instance=ExtResource("6_i4dpe")]
 position = Vector2(552, 324)
 health = 3
 
-[node name="Target_Spawner3" parent="Front" instance=ExtResource("6_i4dpe")]
+[node name="Target_Spawner3" parent="Front" unique_id=754154642 instance=ExtResource("6_i4dpe")]
 position = Vector2(690, 325)
 health = 3
 
-[node name="PrizeShelf" type="Node2D" parent="."]
+[node name="PrizeShelf" type="Node2D" parent="." unique_id=1349826790]
 
-[node name="Target_Spawner" parent="PrizeShelf" instance=ExtResource("6_i4dpe")]
+[node name="Target_Spawner" parent="PrizeShelf" unique_id=237604043 instance=ExtResource("6_i4dpe")]
 position = Vector2(863, 178)
 health = 3
 is_prize = true
 
-[node name="Target_Spawner2" parent="PrizeShelf" instance=ExtResource("6_i4dpe")]
+[node name="Target_Spawner2" parent="PrizeShelf" unique_id=1191932513 instance=ExtResource("6_i4dpe")]
 position = Vector2(966, 178)
 health = 3
 is_prize = true
 
-[node name="Target_Spawner3" parent="PrizeShelf" instance=ExtResource("6_i4dpe")]
+[node name="Target_Spawner3" parent="PrizeShelf" unique_id=306332002 instance=ExtResource("6_i4dpe")]
 position = Vector2(296, 163)
 health = 3
 is_prize = true
 
-[node name="Target_Spawner4" parent="PrizeShelf" instance=ExtResource("6_i4dpe")]
+[node name="Target_Spawner4" parent="PrizeShelf" unique_id=1108165064 instance=ExtResource("6_i4dpe")]
 position = Vector2(212, 161)
 health = 3
 is_prize = true
 
-[node name="Fucker_AI_WIP" parent="." instance=ExtResource("3_4551s")]
+[node name="Fucker_AI_WIP" parent="." unique_id=358379673 instance=ExtResource("3_4551s")]
 position = Vector2(194, 401)
 
-[node name="DialogueSystem" parent="." instance=ExtResource("5_1nsjr")]
+[node name="DialogueSystem" parent="." unique_id=1126117044 instance=ExtResource("5_1nsjr")]
 
-[node name="Vignette" parent="." instance=ExtResource("6_cuaqk")]
+[node name="Vignette" parent="." unique_id=1103736216 instance=ExtResource("6_cuaqk")]
 
-[node name="COMBO_OST" parent="." instance=ExtResource("6_cnd8s")]
-volume_db = -20.0
+[node name="COMBO_OST" parent="." unique_id=188876299 instance=ExtResource("6_cnd8s")]
+volume_db = -38.246
 max_polyphony = 64
 
-[node name="PauseMenu" parent="." instance=ExtResource("7_cuaqk")]
+[node name="PauseMenu" parent="." unique_id=1692104969 instance=ExtResource("7_cuaqk")]
 
-[node name="GUNSHOT_SFX" type="AudioStreamPlayer" parent="."]
+[node name="GUNSHOT_SFX" type="AudioStreamPlayer" parent="." unique_id=605136260]
 stream = ExtResource("8_kqche")
+volume_db = -18.79
 script = ExtResource("9_ykg64")
 
-[node name="Mouse_Cursor" parent="." instance=ExtResource("10_ykg64")]
+[node name="Mouse_Cursor" parent="." unique_id=605537996 instance=ExtResource("10_ykg64")]

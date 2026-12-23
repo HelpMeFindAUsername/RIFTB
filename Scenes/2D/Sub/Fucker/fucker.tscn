@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="uid://cfmsgewyvhf47"]
+[gd_scene format=3 uid="uid://cfmsgewyvhf47"]
 
 [ext_resource type="Script" uid="uid://bqagji1ioim44" path="res://Scripts/fucker.gd" id="1_8jy7u"]
 [ext_resource type="Texture2D" uid="uid://bpxtd6ioxe0ks" path="res://Assets/Fucker/Screaming_Fucker_WIP-Sheet.png" id="2_8jy7u"]
@@ -27,7 +27,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_as6cn")
 }],
-"loop": true,
+"loop": 1,
 "name": &"screaming",
 "speed": 10.0
 }]
@@ -63,36 +63,32 @@ _data = {
 &"walking": SubResource("Animation_8jy7u")
 }
 
-[node name="Fucker" type="Node2D"]
+[node name="Fucker" type="Node2D" unique_id=289464703]
 script = ExtResource("1_8jy7u")
 
-[node name="Fucker_Sprite" type="AnimatedSprite2D" parent="."]
+[node name="Fucker_Sprite" type="AnimatedSprite2D" parent="." unique_id=850866532]
 sprite_frames = SubResource("SpriteFrames_xaqun")
 animation = &"screaming"
 autoplay = "screaming"
 frame_progress = 0.144035
 centered = false
 
-[node name="Fucker_Graze_Hitbox" type="Area2D" parent="."]
+[node name="Fucker_Graze_Hitbox" type="Area2D" parent="." unique_id=1208452728]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Fucker_Graze_Hitbox"]
-visible = false
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Fucker_Graze_Hitbox" unique_id=863917012]
 position = Vector2(151, 225)
 shape = SubResource("RectangleShape2D_adw80")
 debug_color = Color(0.998407, 0, 0.142817, 0.42)
 
-[node name="Fucker_HitBox" type="Area2D" parent="."]
+[node name="Fucker_HitBox" type="Area2D" parent="." unique_id=1603969368]
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="Fucker_HitBox"]
-visible = false
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Fucker_HitBox" unique_id=713024075]
 position = Vector2(151, 225)
 shape = SubResource("RectangleShape2D_jwcaj")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_fv61g")
-}
-autoplay = "walking"
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1572058181]
+libraries/ = SubResource("AnimationLibrary_fv61g")
+autoplay = &"walking"
 
 [connection signal="mouse_entered" from="Fucker_Graze_Hitbox" to="." method="_on_fucker_graze_hitbox_mouse_entered"]
 [connection signal="mouse_exited" from="Fucker_Graze_Hitbox" to="." method="_on_fucker_graze_hitbox_mouse_exited"]

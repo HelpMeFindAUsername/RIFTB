@@ -15,7 +15,7 @@ func _input(event):
 				Global.player_combo = 1
 				Global.spotted = true
 			# Graze: reward a smaller score, only if Global.hit flag was set by another script
-			elif entered_graze and Global.hit:
+			if entered_graze and !entered_hit:
 				print("GRAZED FUCKER")
 				Global.player_score += 0.5
 

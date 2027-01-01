@@ -1,12 +1,10 @@
-[gd_scene load_steps=13 format=3 uid="uid://dsgqh8mqbjihe"]
+[gd_scene format=3 uid="uid://dsgqh8mqbjihe"]
 
 [ext_resource type="Texture2D" uid="uid://60gmhj82ueix" path="res://icon.svg" id="1_e20cu"]
 [ext_resource type="Script" uid="uid://bo51r53d80fyk" path="res://Scripts/camera_2d.gd" id="1_w55bj"]
 [ext_resource type="Script" uid="uid://c1wdncwlg2a2s" path="res://Scripts/pointsDisplay.gd" id="3_j0yne"]
 [ext_resource type="Script" uid="uid://tida1mxev7ud" path="res://Scripts/Combo.gd" id="4_fclq7"]
 [ext_resource type="Script" uid="uid://dh40wo8ngqedt" path="res://Scripts/combo_timer.gd" id="5_f8pr0"]
-[ext_resource type="Script" uid="uid://2jkdxnvxqs8o" path="res://Scripts/mag.gd" id="5_k5bn8"]
-[ext_resource type="Script" uid="uid://deb04vxn6gfuy" path="res://Scripts/reload.gd" id="7_r3n4t"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_j0yne"]
 size = Vector2(1458, 237.5)
@@ -143,7 +141,6 @@ grow_horizontal = 0
 text = "Bullets: "
 horizontal_alignment = 1
 vertical_alignment = 1
-script = ExtResource("5_k5bn8")
 
 [node name="ComboTimer" type="Timer" parent="."]
 wait_time = 4.0
@@ -152,7 +149,6 @@ script = ExtResource("5_f8pr0")
 [node name="ReloadTime" type="Timer" parent="."]
 wait_time = 2.0
 one_shot = true
-script = ExtResource("7_r3n4t")
 
 [connection signal="mouse_entered" from="CanvasLayer/Strong_Movements/Up_Move" to="Camera2D" method="_on_up_move_mouse_entered"]
 [connection signal="mouse_exited" from="CanvasLayer/Strong_Movements/Up_Move" to="Camera2D" method="_on_up_move_mouse_exited"]
